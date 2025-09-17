@@ -10,9 +10,11 @@ function createMainWindow() {
     });
 
     const startUrl = url.format({
-        pathname: path.join(__dirname, "index.html"),
+        pathname: path.join(__dirname, "./app/dist/index.html"),
         protocol: "file",
     });
+
+    mainWindow.webContents.openDevTools();
 
     mainWindow.loadURL(startUrl);
 }
